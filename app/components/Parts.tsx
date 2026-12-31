@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaInstagram, FaEnvelope, FaExternalLinkAlt, FaYoutube, FaFacebook } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaInstagram, FaEnvelope, FaExternalLinkAlt, FaYoutube, FaFacebook, FaTiktok, FaHeart } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { SiLinktree } from "react-icons/si";
 import { Slide } from "../animation/Slide";
@@ -6,7 +6,7 @@ import { socials, projects, profile } from "@/lib/data";
 import { getProjects } from "@/lib/github";
 
 const socialIcons: Record<string, React.ElementType> = {
-  GitHub: FaGithub, LinkedIn: FaLinkedin, Instagram: FaInstagram, Linktree: SiLinktree, Email: FaEnvelope, YouTube: FaYoutube, X: FaXTwitter, Facebook: FaFacebook,
+  GitHub: FaGithub, LinkedIn: FaLinkedin, Instagram: FaInstagram, Linktree: SiLinktree, Email: FaEnvelope, YouTube: FaYoutube, X: FaXTwitter, Facebook: FaFacebook, TikTok: FaTiktok, Saweria: FaHeart,
 };
 
 export function Socials() {
