@@ -86,10 +86,7 @@ export default async function Home() {
       <section className="mt-24">
         <Heading icon={FaGithub}>Contributions</Heading>
         <img src="/snake.svg" alt="Snake animation of Karen's GitHub contributions" loading="lazy" className="w-full" />
-        <details className="mt-6">
-          <summary className="cursor-pointer text-sm underline">Show Pacman version</summary>
-          <img src="/pacman.svg" alt="Pacman animation of Karen's GitHub contributions" loading="lazy" className="w-full mt-4 rounded-lg" />
-        </details>
+        <img src="/pacman.svg" alt="Pacman animation of Karen's GitHub contributions" loading="lazy" className="w-full mt-6 rounded-lg" />
       </section>
     </>
   );
