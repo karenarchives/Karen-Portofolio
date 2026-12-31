@@ -16,9 +16,11 @@ export const socials = [
   { label: "LinkedIn", url: "https://www.linkedin.com/in/karenaguswelas/" },
   { label: "Instagram", url: "https://www.instagram.com/itsme.rensz" },
   { label: "YouTube", url: "https://www.youtube.com/@scubachannel1" },
+  { label: "TikTok", url: "https://www.tiktok.com/@karen.archives" },
   { label: "X", url: "https://x.com/renzbaiter" },
   { label: "Facebook", url: "https://www.facebook.com/profile.php?id=61596754617528" },
   { label: "Linktree", url: "https://linktr.ee/punyaren" },
+  { label: "Saweria", url: "https://saweria.co/scubachannel1" },
   { label: "Email", url: "mailto:karenagusw@gmail.com" },
 ];
 
